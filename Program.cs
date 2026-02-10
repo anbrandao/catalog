@@ -1,4 +1,4 @@
-using catalog_api.Domain.Services;
+//using catalog_api.Domain.Services;
 using catalog_api.Infra.Ef;
 using catalog_api.Interface.Configuration;
 using catalog_api.Messaging;
@@ -61,7 +61,7 @@ builder.Services.AddAuthorization();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerDocumentation();
 
-builder.Services.AddScoped<CatalogService>();
+//builder.Services.AddScoped<CatalogService>();
 
 var app = builder.Build();
 
