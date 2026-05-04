@@ -15,7 +15,7 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();
 
 // =======================
-// MongoDB Settings (obrigatório agora)
+// MongoDB Settings 
 // =======================
 string? mongoConn =
     builder.Configuration["MongoSettings:ConnectionString"] ??
